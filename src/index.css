@@ -1,3 +1,10 @@
+@media (max-width: 768px) {
+    .kpw-hero img {
+        max-height: 150px;
+    }
+}
+
+
 .navbar-toggler {
     border: none !important;
 }
@@ -64,14 +71,14 @@ display-6,
     font-family: 'Montserrat', sans-serif;
     font-display: swap;
     src: local('Sans');
-    src: local('Verdana'), local('Arial'), local(sans-serif); 
+    src: local('Verdana'), local('Arial'), local(sans-serif);
 }
 
 * {
     font-family: 'Nunito', sans-serif;
     font-display: swap;
     src: local('Sans');
-    src: local('Verdana'), local('Arial'), local(sans-serif); 
+    src: local('Verdana'), local('Arial'), local(sans-serif);
 }
 
 a {

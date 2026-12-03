@@ -27,14 +27,7 @@
                     <span class="icon-bar bottom-bar"></span>
                 </button>
                 <div class="collapse navbar-collapse me-3" id="navbarScroll">
-                    <!-- ml-auto still works just fine-->
                     <div class="navbar-nav ms-auto">
-                        <a class="ms-3 nav-link" href="https://wiki.kalen.pw">
-                            wiki
-                        </a>
-                        <a class="ms-3 nav-link" href="https://blog.kalen.pw">
-                            blog
-                        </a>
                         <a class="ms-3 nav-link" href="/resume.pdf">resume</a>
                     </div>
                 </div>
